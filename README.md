@@ -54,7 +54,7 @@ Automated LLM security testing toolkit that detects prompt injection, jailbreaks
 ### 🔍 [CVE Intelligence Dashboard](https://github.com/dpunniya/cve-intelligence-dashboard) — [Live Demo](https://cve-intelligence-dashboard-sqy3f9psswxbbx4zpfheda.streamlit.app)
 AI powered security intelligence tool that fetches real time vulnerability data from the US National Vulnerability Database and uses LLMs to generate plain English summaries and classifications.
 
-`RAG` `LLMs` `OpenRouter API` `Streamlit` `AWS` `Python`
+`RAG` `LLMs` `OpenRouter API` `Streamlit` `AWS` `Python` `Vector Db`
 
 ---
 
