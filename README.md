@@ -1,137 +1,199 @@
+
 <div align="center">
 
-# Hi, I'm Dharani Punniyamoorthi 👋
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:14243D,100:2563EB&height=220&section=header&text=Dharani%20Punniyamoorthi&fontSize=35&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40&desc=Software%20Engineering%20%7C%20Applied%20AI&descAlignY=62&descSize=17"/>
 
-### Software Engineer | Full Stack & Applied AI
-### LLMs · Agentic Systems · RAG · Evaluation
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&pause=1500&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+intelligent+software+systems;Evaluating+LLMs+and+agentic+workflows;Engineering+for+reliability+and+scale)](https://git.io/typing-svg)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/punniyamoorthidharani)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dharanimoorthi2002@gmail.com)
+[![Email](https://img.shields.io/badge/Email-21262D?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dharanimoorthi2002@gmail.com)
 
 </div>
 
----
+## ⚡ About
 
-## About Me
+I work at the intersection of software engineering and applied AI,
+with a focus on building intelligent applications and understanding
+what makes them reliable.
 
-I build software systems at the intersection of full-stack 
-engineering and applied AI.
+My engineering interests span backend systems, full-stack
+development, agentic workflows, retrieval architectures,
+LLM evaluation, and AI security.
 
-I'm particularly interested in what happens beyond model 
-integration: how we retrieve the right information, evaluate 
-AI behavior, orchestrate reliable workflows, and build 
-applications that people can actually use.
+Currently building **EvalHub** — an experimental framework
+for comparing and evaluating LLM architectures.
 
-My background spans backend engineering, microservices, 
-cloud-based applications, full-stack development, and 
-LLM-powered systems.
+🎓 MS in Computer Engineering — Syracuse University
 
-- Building EvalHub, an experimental framework for LLM 
-  and agent evaluation.
-- Working on hybrid retrieval, document processing, 
-  citation validation, and AI system reliability.
-- MS in Computer Engineering, Syracuse University.
-- Based in Florida,New York United States.
+📍 United States
 
 ---
 
-## Featured Projects
+## Engineering Focus
 
-### 🧪 [EvalHub — LLM & Agent Evaluation](https://github.com/dpunniya/multi-agent-llm-evaluation)
+<table>
+<tr>
+<td width="50%">
 
-An experimental framework for comparing LLM architectures 
-across accuracy, token consumption, statistical confidence, 
-and question-level failures.
+### 🧠 Applied AI
+- LLM applications
+- Agentic workflows
+- Retrieval-augmented generation
+- LLM evaluation
 
-- Implements six evaluation configurations, ranging from 
-  single-call inference to multi-agent recovery workflows.
-- Addresses known answer-key leakage paths through 
-  independent verification and automated regression tests.
-- Includes paired statistical comparisons, confidence 
-  intervals, failure classification, and experiment reporting.
+</td>
+<td width="50%">
 
-**Initial experiment — 100 GSM8K questions:**
+### ⚙️ Software Engineering
+- Backend services
+- REST APIs and microservices
+- Full-stack applications
+- Distributed systems
 
-| Architecture | Accuracy | Tokens/Question |
-|---|---:|---:|
-| Single LLM call | 98% | 302 |
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### 📊 AI Reliability
+- Evaluation datasets
+- Experimental comparisons
+- Failure analysis
+- Automated testing
+
+</td>
+<td width="50%">
+
+### ☁️ Infrastructure
+- Cloud-based applications
+- Relational and vector databases
+- Background processing
+- CI/CD
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🚀 Selected Projects
+
+### 01 — EvalHub
+
+**LLM & Agent Evaluation Framework**
+
+[![Repository](https://img.shields.io/badge/View_Repository-181717?style=flat-square&logo=github)](https://github.com/dpunniya/multi-agent-llm-evaluation)
+![Status](https://img.shields.io/badge/Status-In_Development-2563EB?style=flat-square)
+
+An experimental framework for measuring how different LLM
+architectures perform under the same evaluation conditions.
+
+- Six evaluation configurations
+- Independent verification and recovery workflows
+- Regression testing for known answer-key leakage paths
+- Statistical comparisons and failure analysis
+
+| Architecture | Accuracy | Tokens / Question |
+|:---|:---:|---:|
+| Single call | 98% | 302 |
 | Retrieved examples | 95% | 872 |
 | 4-agent pipeline | 97% | 1,403 |
 
-The multi-agent pipeline consumed 4.65× more tokens 
-without a statistically significant accuracy improvement 
-over the baseline in this experiment.
+> Initial experiment: 100 GSM8K questions using one Gemini model.
+> No statistically significant accuracy gain over the baseline.
 
-**Status:** Active development
-
-`Python` `Gemini API` `LLM Evaluation` `SciPy` `pytest`
+`Python` `Gemini` `SciPy` `pytest` `LLM Evaluation`
 
 ---
 
-### 🔍 [CVE Intelligence Dashboard](https://github.com/dpunniya/cve-intelligence-dashboard)
+### 02 — CVE Intelligence Dashboard
 
-An AI-powered vulnerability intelligence platform designed 
-to make cybersecurity data accessible through natural-language 
-search and evidence-grounded responses.
+**AI-powered vulnerability intelligence**
 
-- Semantic retrieval and retrieval-augmented generation.
-- Citation validation against retrieved vulnerability records.
-- REST APIs, database persistence, background processing, 
-  rate limiting, and automated testing.
+[![Repository](https://img.shields.io/badge/View_Repository-181717?style=flat-square&logo=github)](https://github.com/dpunniya/cve-intelligence-dashboard)
+[![Demo](https://img.shields.io/badge/Live_Demo-2563EB?style=flat-square)](https://cve-intelligence-dashboard-1.onrender.com)
 
-`Python` `FastAPI` `PostgreSQL` `pgvector` `Redis` `RAG`
+Natural-language vulnerability investigation backed by
+semantic retrieval, CVE records, and citation validation.
 
----
-
-### 🛡️ [Red Team AI](https://github.com/dpunniya/redteam-ai)
-
-An AI security testing application for identifying potentially 
-adversarial inputs, including prompt injection, jailbreaks, 
-role hijacking, and data extraction attempts.
-
-Supports document-based batch scanning and downloadable 
-security reports.
-
-`Python` `FastAPI` `LangChain` `Gemini` `Streamlit`
+`FastAPI` `PostgreSQL` `pgvector` `Redis` `RAG`
 
 ---
 
-### 🏥 [Healthcare Insurance Cost Prediction](https://github.com/dpunniya/healthcare-insurance-cost-prediction)
+### 03 — Red Team AI
 
-A comparative machine learning experiment exploring regression 
-models, feature interactions, and the factors influencing 
-healthcare insurance costs.
+**LLM security and adversarial input detection**
 
-`Python` `scikit-learn` `Pandas` `Feature Engineering`
+[![Repository](https://img.shields.io/badge/View_Repository-181717?style=flat-square&logo=github)](https://github.com/dpunniya/redteam-ai)
+
+An AI security application for detecting potentially
+adversarial prompts, including prompt injection,
+jailbreaks, and role hijacking.
+
+`Python` `LangChain` `Gemini` `Streamlit`
 
 ---
 
-## Technical Toolkit
+### 04 — Healthcare Insurance Cost Prediction
 
-**Languages**
-Python · Java · TypeScript · JavaScript · SQL
+**Applied Machine Learning**
 
-**Applied AI**
-LangChain · LangGraph · RAG · LLM Evaluation · MCP ·
-Agentic Workflows · Semantic Kernel
+[![Repository](https://img.shields.io/badge/View_Repository-181717?style=flat-square&logo=github)](https://github.com/dpunniya/healthcare-insurance-cost-prediction)
 
-**Backend Engineering**
-FastAPI · Spring Boot · REST APIs · Microservices
+Comparative regression modeling with feature engineering
+and analysis of healthcare insurance cost drivers.
 
-**Frontend Engineering**
-React · Redux · TypeScript · Streamlit
+`scikit-learn` `Pandas` `Python`
 
-**Data & Infrastructure**
-PostgreSQL · pgvector · Redis · AWS · Docker · Kafka
+---
 
-**Engineering Practices**
-Git · CI/CD · pytest · Automated Testing
+## 🛠️ Technology Stack
+
+### Languages
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-E76F00?style=for-the-badge&logo=openjdk&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+
+### Applied AI & Machine Learning
+
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+
+### Full Stack & Backend
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+
+### Cloud & Data
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kafka](https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
+
+---
+
+## 📈 GitHub Activity
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=dpunniya&theme=github-compact&hide_border=true&area=true"/>
+
+</div>
 
 ---
 
 <div align="center">
 
-*Building intelligent systems. Understanding their failures.
-Making them more reliable.*
+**Build. Evaluate. Improve. Repeat.**
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:2563EB&height=100&section=footer"/>
 
 </div>
+
