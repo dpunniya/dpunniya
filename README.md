@@ -31,7 +31,7 @@ LLM-powered systems.
 - Working on hybrid retrieval, document processing, 
   citation validation, and AI system reliability.
 - MS in Computer Engineering, Syracuse University.
-- Based in Florida, United States.
+- Based in Florida,New York United States.
 
 ---
 
